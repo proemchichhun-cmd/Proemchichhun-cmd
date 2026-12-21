@@ -19,4 +19,4 @@
 ## 📫 Connect With Me
 - [Facebook](https://www.facebook.com/proemchichhun)
 - [YouTube](https://www.youtube.com/channel/UCycX_felWhcMmatCN7gQduQ)
--[Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/proem_chichhun)
+- [Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/proem_chichhun)
