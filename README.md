@@ -20,3 +20,4 @@
 - [Facebook](https://www.facebook.com/share/1FVHng9iGr/)
 - [YouTube](https://www.youtube.com/channel/UCycX_felWhcMmatCN7gQduQ)
 - [Telegram](https://t.me/proem_chichhun)
+- [Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
