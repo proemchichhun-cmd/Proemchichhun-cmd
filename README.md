@@ -18,5 +18,5 @@
 
 ## 📫 Connect With Me
 - [Facebook](https://www.facebook.com/proemchichhun)
-- [YouTube](https://www.youtube.com/@proemchichhun)
-- [Instagram](https://www.instagram.com/proemchichhun)
+- [YouTube](https://www.youtube.com/channel/UCycX_felWhcMmatCN7gQduQ)
+- [Instagram](https://www.instagram.com/@proem_chichhun)
