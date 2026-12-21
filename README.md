@@ -19,4 +19,4 @@
 ## 📫 Connect With Me
 - [Facebook](https://www.facebook.com/proemchichhun)
 - [YouTube](https://www.youtube.com/channel/UCycX_felWhcMmatCN7gQduQ)
-- [Instagram](@proem_chichhun)
+- [telegram](https://www.telegram@proem_chichhun)
